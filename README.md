@@ -1,7 +1,7 @@
 <h1 align="center">Oi, eu sou o Carlos 👋</h1>
 
 <p align="center">
-  QA Automation Engineer · Java · Spring Boot<br>
+  QA Automation Engineer · Dev Java · Spring Boot<br>
   Curitiba, Brasil 🇧🇷
 </p>
 
