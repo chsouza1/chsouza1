@@ -1,11 +1,12 @@
-<h1 align="center">Oi, eu sou o Carlos 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6DB33F&height=200&section=header&text=Carlos%20Henrique&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=QA%20Automation%20Engineer%20%C2%B7%20Dev%20Java%20%C2%B7%20Spring%20Boot&descSize=18&descAlignY=58" width="100%" alt="Carlos Henrique" />
 
 <p align="center">
-  QA Automation Engineer · Dev Java · Spring Boot<br>
-  Curitiba, Brasil 🇧🇷
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pduration=2000&center=true&vCenter=true&width=520&lines=Oi%2C+eu+sou+o+Carlos+%F0%9F%91%8B;Automa%C3%A7%C3%A3o+de+testes+%2B+backend+Java;Construindo+sistemas+do+banco+ao+deploy" alt="Apresentação animada" />
 </p>
 
----
+<p align="center">
+  📍 Curitiba, Brasil 🇧🇷 &nbsp;·&nbsp; 🎓 ADS na PUCPR
+</p>
 
 ## Sobre mim
 
