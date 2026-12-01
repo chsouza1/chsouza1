@@ -12,7 +12,7 @@
 Trabalho com **automação de testes** e venho do **desenvolvimento backend**: são cerca de 5 anos de Java, com Spring Boot e Jakarta EE. Isso me ajuda a testar sistemas entendendo como eles são construídos por dentro, e não só como eles se comportam por fora.
 
 - 🧪 Hoje: automação de testes em projetos de grande porte
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas na **PUCPR**
+- 🎓 Formado Análise e Desenvolvimento de Sistemas na **PUCPR**
 - 🛠️ Fora do trabalho: construo sistemas completos, do banco de dados ao deploy
 
 <!-- Para listar as ferramentas de teste que você usa (ex.: Selenium, Cucumber, RestAssured), adicione uma linha em "Stack" abaixo. -->
